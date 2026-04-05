@@ -1,0 +1,11 @@
+[package]
+name = "api"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+axum = "0.8.8"
+cargo-watch = "8.5.3"
+serde = {version = "1.0.228", features = ["derive"]}
+db = {path = "../db"}
+tokio = { version = "1.51.0", features = ["full"]}
