@@ -23,6 +23,3 @@ async fn main() {
     println!("server is running on port 8000");
     axum::serve(listener, app).await.unwrap();
 }
-
-
-

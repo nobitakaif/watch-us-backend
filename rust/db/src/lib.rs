@@ -1,11 +1,20 @@
+use diesel::{Connection, PgConnection};
 
+pub mod schema;
 pub struct Store{
-    pub url : String
+    pub conn : PgConnection
+}
+
+impl Default for Store{
+    fn default() -> Self{
+        let connection =  PgConnection::establish(database_url)
+        Self { conn }
+    }
 }
 
 impl Store{
-    pub fn create_website(&self)-> String{
-        String::from("user-43214341431241324")
+    pub fn create_website(&self){
+        
     }
 
     pub fn get_website(){
