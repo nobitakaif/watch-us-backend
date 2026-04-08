@@ -2,7 +2,7 @@
 
 
 use axum::Json;
-use db::Store;
+use db::store::Store;
 
 use crate::request_input::CreateWebsiteInput;
 use crate::request_output::CreateWebsiteReponse;
@@ -16,7 +16,7 @@ pub async fn create_website(Json(data) : Json<CreateWebsiteInput>) -> Json<Creat
     print!("{}", data.url);
     // database query
     let store = Store{
-        url : data.url
+        conn : data.url
     };
     Json(CreateWebsiteReponse { id: store.create_website() })
     

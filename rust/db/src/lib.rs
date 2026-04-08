@@ -1,23 +1,5 @@
-use diesel::{Connection, PgConnection};
-
+use crate::store::Store;
 pub mod schema;
-pub struct Store{
-    pub conn : PgConnection
-}
-
-impl Default for Store{
-    fn default() -> Self{
-        let connection =  PgConnection::establish(database_url)
-        Self { conn }
-    }
-}
-
-impl Store{
-    pub fn create_website(&self){
-        
-    }
-
-    pub fn get_website(){
-
-    }
-}
+pub mod config;
+pub mod store;
+pub mod models;
