@@ -18,6 +18,6 @@ pub async fn create_website(Json(data) : Json<CreateWebsiteInput>) -> Json<Creat
     let store = Store{
         conn : data.url
     };
-    Json(CreateWebsiteReponse { id: store.create_website() })
+    Json(CreateWebsiteReponse { id: store.create_user })
     
 }
